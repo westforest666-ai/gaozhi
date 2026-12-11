@@ -1,0 +1,1625 @@
+{
+ "version": 3,
+ "books": [
+  {
+   "id": "b_mxh1ryrwhujs92j",
+   "title": "长夜将明",
+   "type": "split",
+   "target": 0,
+   "createdAt": 1796357936587,
+   "updatedAt": 1796876336587,
+   "volumes": [
+    {
+     "id": "v_mxh1ryrwa2xea2k",
+     "title": "第一卷 · 北地",
+     "collapsed": false,
+     "chapters": [
+      {
+       "id": "c_mxh1ryrwc76p22l",
+       "title": "第一章 雪线",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 1 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "沈砚之越过雪线南下，带着半枚断符和七枚银铢。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrw7iz142m",
+       "title": "第二章 半枚符",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 2 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "交代断符来历，右半枚下落不明。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwhxlmp2n",
+       "title": "第三章 车辙",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 3 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "车马行老周接了这一趟，只送到渡口。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwl0e3t2o",
+       "title": "第四章 三味药",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 4 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "苏晚配三味药救阿梧，第四味没用。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwju10l2p",
+       "title": "第五章 破庙",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 5 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "破庙避雨，苏晚与沈砚之第一次说上话。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrw7u7p52q",
+       "title": "第六章 引灵香",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 6 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "雾里有引灵香，说明有人在等他们。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwcf1172r",
+       "title": "第七章 渡口",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 7 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "渡口只剩三条船，雾散之前必须走。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwnbvvu2s",
+       "title": "第八章 截杀",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 8 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "陆沉舟的人在渡口动手，沈砚之负伤脱身。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwxunud2t",
+       "title": "第九章 同行",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 9 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "苏晚决定跟着走，理由没说清。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwxuwkm2u",
+       "title": "第十章 铜腰牌",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 10 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "腰牌上的编号被人磨掉了，老周认出了形制。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwxfs1d2v",
+       "title": "第十一章 父子",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 11 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "陆沉舟与裴无咎的关系挑明，是父子。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwrc6dz2w",
+       "title": "第十二章 名录",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 12 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "天枢阁的名录上还留着沈砚之的名字。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwnqisl2x",
+       "title": "第十三章 九品塔",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 13 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "九品塔上到第八层的人不超过五个。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwqztmw2y",
+       "title": "第十四章 阿梧",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 14 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "沈砚之在雪地捡回阿梧，此后她跟着走。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwn314a2z",
+       "title": "第十五章 承平通宝",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 15 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "白婆婆收银铢只收旧钱，全是承平通宝。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwu8ml130",
+       "title": "第十六章 刀法",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 16 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "谢停云教了一套刀法，没收徒。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwknom831",
+       "title": "第十七章 旧识",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 17 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "裴无咎与谢停云二十年前就认识。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwcgj8n32",
+       "title": "第十八章 守夜",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 18 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "苏晚发现铺子对面有人守夜。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwirl7633",
+       "title": "第十九章 回执",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 19 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "姜拂看见了，但回执上一个字都没写。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwa39uq34",
+       "title": "第二十章 白婆婆",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 20 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "done",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 3523,
+        "tokOut": 587,
+        "sum": "白婆婆一条消息换一个人情，何时还由她定。"
+       }
+      },
+      {
+       "id": "c_mxh1ryrwq7u7j35",
+       "title": "第二十一章 试探",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 21 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrw6ko8b36",
+       "title": "第二十二章 主使",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 22 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrwt0p5x37",
+       "title": "第二十三章 断口",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 23 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrwvdb7s38",
+       "title": "第二十四章 未认",
+       "content": "雪线以南一百里，风是暖的。沈砚之在坡上停下来，回头看那条线，线北边还在下雪。\n\n他把手伸进袖子里，摸到那半枚断符。断口很齐，不像是折断的，倒像是被什么东西齐齐切开。\n\n下山的路走了两天。第二天傍晚遇见第一户人家，门口挂着一串晒干的引灵香。\n\n他没敲门。绕过这户人家，再往南走了半个时辰，天才黑。\n\n（第 24 章原文 · 导入的稿子只读）",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 1796876336587,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      }
+     ]
+    }
+   ],
+   "curVol": "v_mxh1ryrwa2xea2k",
+   "materials": {
+    "rules": [
+     {
+      "id": "m_mxh1ryrw25fzp10",
+      "name": "灵息不可外借",
+      "body": "借出去收不回来，会连着自己那一份一起流走。全书只破过一次，代价是那人再也走不动路。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwsg81y11",
+      "name": "断符认主",
+      "body": "符断成两半时，只有原先持符的人能把它接回去。别人接，接上也是废的。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwihwa012",
+      "name": "境界不可越阶杀人",
+      "body": "低于对方三阶以上，灵息在体内会自行溃散。这条是全书冲突的地基。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrw7ek3j13",
+      "name": "死人不出声",
+      "body": "书里的死者不会以任何形式说话，包括回忆与梦境。这条是给后面所有\"复活\"留的边界。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwi3k5814",
+      "name": "天枢阁的名录只记活人",
+      "body": "死了要从名录上划掉，否则会有第二个人用那个名字。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwws5oc15",
+      "name": "南荒的路每年走一遍",
+      "body": "不走，路就没了。这是马帮七头人每年必须亲自走一次的原因。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwg47eb16",
+      "name": "药不过三味",
+      "body": "苏晚配药最多三味，第四味一定相冲。这是她的规矩，也是她的限制。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrw33om517",
+      "name": "承诺不能改口",
+      "body": "谢停云那一句承诺，说出口就不能改，改了人就废了。全书没人试过。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     }
+    ],
+    "characters": [
+     {
+      "id": "m_mxh1ryrvyfehs0",
+      "name": "沈砚之",
+      "body": "主线视角。北地逃出来的旧部之后，身上带着半枚断符。说话短，答应的事一定做到，从不解释理由。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "lead",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrvkkh1m1",
+      "name": "苏晚",
+      "body": "药铺老板的女儿，识得草药与毒。嘴快，怕安静。左手腕有一道旧疤，从不说来历。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "lead",
+      "side": "good",
+      "gender": "female",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrvztcd62",
+      "name": "陆沉舟",
+      "body": "反派。天枢阁执事，笑的时候眼睛不动。真正想要的不是权，是让所有人欠他。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "evil",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrvsewf43",
+      "name": "白婆婆",
+      "body": "南荒马帮的老人。知道三州所有人的底细，卖消息不收钱，只收一个人情。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "female",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrvnlf0j4",
+      "name": "阿梧",
+      "body": "沈砚之在雪地里捡回来的哑女，会写字，写得比说得好。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "female",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrv6luxj5",
+      "name": "裴无咎",
+      "body": "天枢阁少主。想做好人，但每一步都在替父亲收拾烂摊子。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrv0deui6",
+      "name": "谢停云",
+      "body": "游方剑客。守着一句二十年前的承诺，守到人死也没收手。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrvqt9vv7",
+      "name": "姜拂",
+      "body": "陆沉舟的人。负责盯着苏晚，盯了三个月，最后一晚没上报。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "evil",
+      "gender": "female",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrv1a4c58",
+      "name": "老周",
+      "body": "车马行的掌柜。三州的路他都走过，话多，句句掺水，但从不撒谎。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrv7phzj9",
+      "name": "秦九",
+      "body": "只在暗处出现。给钱就办事，价钱越高越可靠。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "evil",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     }
+    ],
+    "maps": [
+     {
+      "id": "m_mxh1ryrwhu5do18",
+      "name": "三州舆图",
+      "body": "中州居中，北地在其北，隔一条封江。南荒在最南，实际是一片没有边界的山。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwc5gbv19",
+      "name": "渡口",
+      "body": "中州与北地之间唯一还在使用的渡口。船只有三条，掌船的是老周的表亲。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwa6f3o1a",
+      "name": "天枢阁",
+      "body": "建在中州城北的旧塔上，一层一个执事，最上面一层空着。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     }
+    ],
+    "codex": [
+     {
+      "id": "m_mxh1ryrwfh51h1b",
+      "name": "断符",
+      "body": "半枚玄铁符，断口不齐。沈砚之身上那枚是左半，右半下落不明。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwjipwx1c",
+      "name": "玄铁",
+      "body": "黑得发亮，敲上去没有回声。兵器用它开刃，符用它当骨。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwuz26r1d",
+      "name": "银铢",
+      "body": "外圆内方，正面铸年号，背面什么都没有。南荒那边认重量，不认年号。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrw6psmq1e",
+      "name": "引灵香",
+      "body": "点燃后三个时辰内能感知到附近有人动用灵息。味苦，烧完不留灰。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwla5bs1f",
+      "name": "封江",
+      "body": "北地与中州之间的江。冬天不冻，船行到中间会突然没风。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwe5x3x1g",
+      "name": "承平通宝",
+      "body": "旧钱。市面上已经不用了，但白婆婆收。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwg69f01h",
+      "name": "雪线",
+      "body": "北地以南一百里，过了这条线就不下雪。逃出来的人都在这一带被截住。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwepcp91i",
+      "name": "哑药",
+      "body": "喝了说不出话，不伤喉咙。阿梧是怎么哑的，书里没写。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrwn33s71j",
+      "name": "旧部腰牌",
+      "body": "铜的，正面刻编号，背面刻姓。沈砚之那块的编号被人磨掉了。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     },
+     {
+      "id": "m_mxh1ryrw8ww611k",
+      "name": "九品塔",
+      "body": "天枢阁里那座塔，一层一个境界。上到第八层的人不超过五个。",
+      "img": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587,
+      "grp": "",
+      "role": "support",
+      "side": "good",
+      "gender": "male",
+      "src": {
+       "by": "ai",
+       "conf": "ok",
+       "ch": "",
+       "chTitle": ""
+      }
+     }
+    ]
+   },
+   "relations": [
+    {
+     "id": "r_mxh1ryrvd02e2a",
+     "a": "m_mxh1ryrvyfehs0",
+     "b": "m_mxh1ryrvkkh1m1",
+     "label": "同行",
+     "kind": "both",
+     "conf": "ok",
+     "why": "第 9 章在破庙避雨，之后一路同行",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvvwjarb",
+     "a": "m_mxh1ryrvyfehs0",
+     "b": "m_mxh1ryrvnlf0j4",
+     "label": "收养",
+     "kind": "one",
+     "conf": "ok",
+     "why": "第 14 章雪地捡回，此后跟着走",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrv84hinc",
+     "a": "m_mxh1ryrvyfehs0",
+     "b": "m_mxh1ryrvztcd62",
+     "label": "敌对",
+     "kind": "both",
+     "conf": "ok",
+     "why": "第 22 章确认陆沉舟是当年那队人的主使",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvfblqfd",
+     "a": "m_mxh1ryrvyfehs0",
+     "b": "m_mxh1ryrvsewf43",
+     "label": "亏欠",
+     "kind": "one",
+     "conf": "ok",
+     "why": "白婆婆给了一次消息，人情未还",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvw7i0te",
+     "a": "m_mxh1ryrvkkh1m1",
+     "b": "m_mxh1ryrvqt9vv7",
+     "label": "被监视",
+     "kind": "one",
+     "conf": "ok",
+     "why": "第 18 章发现有人在铺子对面守夜",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvgi4quf",
+     "a": "m_mxh1ryrvztcd62",
+     "b": "m_mxh1ryrv6luxj5",
+     "label": "父子",
+     "kind": "one",
+     "conf": "ok",
+     "why": "第 11 章挑明，此前只当是上下级",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvt1h7ag",
+     "a": "m_mxh1ryrvztcd62",
+     "b": "m_mxh1ryrvqt9vv7",
+     "label": "主使",
+     "kind": "one",
+     "conf": "ok",
+     "why": "姜拂替陆沉舟办事，报酬是一张通行文书",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvwj1g0h",
+     "a": "m_mxh1ryrv6luxj5",
+     "b": "m_mxh1ryrv0deui6",
+     "label": "旧识",
+     "kind": "both",
+     "conf": "ok",
+     "why": "二十年前的事，两人各记一半",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvgjzc1i",
+     "a": "m_mxh1ryrv0deui6",
+     "b": "m_mxh1ryrvyfehs0",
+     "label": "授艺",
+     "kind": "one",
+     "conf": "ok",
+     "why": "第 16 章教了一套刀法，没收徒",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvkrmpfj",
+     "a": "m_mxh1ryrvsewf43",
+     "b": "m_mxh1ryrv1a4c58",
+     "label": "旧交",
+     "kind": "both",
+     "conf": "ok",
+     "why": "同一批走南荒的人，剩下他们两个",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvwkg1lk",
+     "a": "m_mxh1ryrv1a4c58",
+     "b": "m_mxh1ryrvyfehs0",
+     "label": "雇主",
+     "kind": "one",
+     "conf": "ok",
+     "why": "第 7 章雇了车，一路把人送到渡口",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvl6c0pl",
+     "a": "m_mxh1ryrvkkh1m1",
+     "b": "m_mxh1ryrvnlf0j4",
+     "label": "照看",
+     "kind": "one",
+     "conf": "ok",
+     "why": "教她认字，一天三个",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvn1knkm",
+     "a": "m_mxh1ryrv7phzj9",
+     "b": "m_mxh1ryrvztcd62",
+     "label": "雇佣",
+     "kind": "one",
+     "conf": "ok",
+     "why": "拿钱办事，不认人",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvjsrlen",
+     "a": "m_mxh1ryrvqt9vv7",
+     "b": "m_mxh1ryrvkkh1m1",
+     "label": "动摇",
+     "kind": "one",
+     "conf": "ok",
+     "why": "最后一晚没上报，原因未写明",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrvc3g2eo",
+     "a": "m_mxh1ryrv6luxj5",
+     "b": "m_mxh1ryrvyfehs0",
+     "label": "试探",
+     "kind": "both",
+     "conf": "ok",
+     "why": "两边都在摸底，谁都没先摊牌",
+     "ch": ""
+    },
+    {
+     "id": "r_mxh1ryrv4dl0ap",
+     "a": "m_mxh1ryrvztcd62",
+     "b": "m_mxh1ryrvsewf43",
+     "label": "索债",
+     "kind": "one",
+     "conf": "ok",
+     "why": "白婆婆欠他一条命，他等了十年才来讨",
+     "ch": ""
+    }
+   ],
+   "relPos": {
+    "m_mxh1ryrvyfehs0": {
+     "x": 620,
+     "y": 300
+    },
+    "m_mxh1ryrvkkh1m1": {
+     "x": 796,
+     "y": 125
+    },
+    "m_mxh1ryrvztcd62": {
+     "x": 905,
+     "y": 233
+    },
+    "m_mxh1ryrvsewf43": {
+     "x": 820,
+     "y": 347
+    },
+    "m_mxh1ryrvnlf0j4": {
+     "x": 796,
+     "y": 475
+    },
+    "m_mxh1ryrv6luxj5": {
+     "x": 620,
+     "y": 516
+    },
+    "m_mxh1ryrv0deui6": {
+     "x": 497,
+     "y": 422
+    },
+    "m_mxh1ryrvqt9vv7": {
+     "x": 335,
+     "y": 367
+    },
+    "m_mxh1ryrv1a4c58": {
+     "x": 335,
+     "y": 233
+    },
+    "m_mxh1ryrv7phzj9": {
+     "x": 497,
+     "y": 178
+    }
+   },
+   "outline": {
+    "main": [
+     {
+      "id": "ol_mxh1ryrwrogg41w",
+      "kind": "main",
+      "title": "北地逃人",
+      "body": "沈砚之带着半枚断符南下，在渡口被截。这一段的目的是把三州的势力关系一次摆出来。",
+      "evIds": [
+       "ev_mxh1ryrw9x42k1l"
+      ],
+      "fgIds": [],
+      "toMain": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     },
+     {
+      "id": "ol_mxh1ryrwmlfk71x",
+      "kind": "main",
+      "title": "同行",
+      "body": "与苏晚、阿梧一路走到南荒。这一段不推进主线，只建立关系。",
+      "evIds": [
+       "ev_mxh1ryrw1l6xo1m"
+      ],
+      "fgIds": [
+       "fg_mxh1ryrw5ujan1r",
+       "fg_mxh1ryrwuk4r01t"
+      ],
+      "toMain": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     },
+     {
+      "id": "ol_mxh1ryrw09jyu1y",
+      "kind": "main",
+      "title": "天枢阁",
+      "body": "进入中州，撞上陆沉舟。第一次交手，输。",
+      "evIds": [],
+      "fgIds": [
+       "fg_mxh1ryrwm0yac1s"
+      ],
+      "toMain": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     },
+     {
+      "id": "ol_mxh1ryrwzf6zn1z",
+      "kind": "main",
+      "title": "断符",
+      "body": "找右半枚。找到之后发现接不上，因为持符的人已经换了。",
+      "evIds": [
+       "ev_mxh1ryrw6p6ql1p"
+      ],
+      "fgIds": [
+       "fg_mxh1ryrwj45h11u"
+      ],
+      "toMain": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     },
+     {
+      "id": "ol_mxh1ryrwuiwmb20",
+      "kind": "main",
+      "title": "收尾",
+      "body": "陆沉舟的局摊开，谢停云的事了结。",
+      "evIds": [
+       "ev_mxh1ryrwi2z8f1q"
+      ],
+      "fgIds": [
+       "fg_mxh1ryrwkhc051v"
+      ],
+      "toMain": "",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     }
+    ],
+    "sub": [
+     {
+      "id": "ol_mxh1ryrwf8h6621",
+      "kind": "sub",
+      "title": "姜拂的动摇",
+      "body": "从第 18 章开始埋。她替陆沉舟办事，但每一次回执都晚一天。到最后一次，她什么都没写。",
+      "evIds": [
+       "ev_mxh1ryrwsgctj1o"
+      ],
+      "fgIds": [],
+      "toMain": "ol_mxh1ryrw09jyu1y",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     },
+     {
+      "id": "ol_mxh1ryrwpt48x22",
+      "kind": "sub",
+      "title": "白婆婆的人情",
+      "body": "她要的不是钱，是一个能在关键时候兑现的承诺。这条线到结尾才收。",
+      "evIds": [
+       "ev_mxh1ryrwtf0dw1n"
+      ],
+      "fgIds": [
+       "fg_mxh1ryrwj45h11u"
+      ],
+      "toMain": "ol_mxh1ryrwmlfk71x",
+      "createdAt": 1796876336587,
+      "updatedAt": 1796876336587
+     }
+    ]
+   },
+   "events": [
+    {
+     "id": "ev_mxh1ryrw9x42k1l",
+     "name": "渡口截杀",
+     "content": "陆沉舟的人在渡口动的手，理由是说沈砚之带了不该带的东西。",
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "ev_mxh1ryrw1l6xo1m",
+     "name": "破庙避雨",
+     "content": "苏晚与沈砚之第一次说上话，因为阿梧发烧。",
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "ev_mxh1ryrwtf0dw1n",
+     "name": "白婆婆的价",
+     "content": "一条消息换一个人情，人情什么时候还由她定。",
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "ev_mxh1ryrwsgctj1o",
+     "name": "姜拂没上报",
+     "content": "那一晚她看见了，但什么都没写进回执。",
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "ev_mxh1ryrw6p6ql1p",
+     "name": "断符合上",
+     "content": "左半与右半对上，但接的人不对，符没认。",
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "ev_mxh1ryrwi2z8f1q",
+     "name": "谢停云收刀",
+     "content": "守了二十年的事有了结果，他把刀埋了。",
+     "createdAt": 1796876336587
+    }
+   ],
+   "frags": [
+    {
+     "id": "fg_mxh1ryrw5ujan1r",
+     "text": "苏晚不说左手的疤是怎么来的。",
+     "seq": 1,
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "fg_mxh1ryrwm0yac1s",
+     "text": "沈砚之那块腰牌上的编号被人磨掉了。",
+     "seq": 2,
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "fg_mxh1ryrwuk4r01t",
+     "text": "阿梧写字的时候，笔顺和北地的写法一样。",
+     "seq": 3,
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "fg_mxh1ryrwj45h11u",
+     "text": "白婆婆收的银铢，全是旧的承平通宝。",
+     "seq": 4,
+     "createdAt": 1796876336587
+    },
+    {
+     "id": "fg_mxh1ryrwkhc051v",
+     "text": "陆沉舟说「我等的不是这一天」，他没说等的是哪一天。",
+     "seq": 5,
+     "createdAt": 1796876336587
+    }
+   ],
+   "ideas": [
+    {
+     "id": "id_mxh1ryrwpyvim23",
+     "text": "苏晚第一次看见断符的时候，不该有反应。她认出来要更晚。",
+     "at": 1796876336587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrw7w3y424",
+     "text": "「借了要还」这句，能不能让一个人说出来之后立刻应验。",
+     "at": 1796865536587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrwfpsc725",
+     "text": "三州的路每年走一遍——那如果某一年没人走，会发生什么。",
+     "at": 1796854736587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrwh2w1826",
+     "text": "阿梧的笔顺是伏笔，但不要在第 30 章之前提。",
+     "at": 1796843936587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrw4ihly27",
+     "text": "陆沉舟不想要权。他想要所有人欠他。这个动机要撑得住他所有行为。",
+     "at": 1796833136587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrwbk3gm28",
+     "text": "老周话多但从不撒谎，这一条要有人当面验证一次。",
+     "at": 1796822336587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrwe1nfj29",
+     "text": "谢停云那句承诺到底是什么，写到最后一章再给。",
+     "at": 1796811536587,
+     "bornSec": ""
+    },
+    {
+     "id": "id_mxh1ryrw90oo32a",
+     "text": "结尾不要让沈砚之赢。让断符合上但没认他，就够了。",
+     "at": 1796800736587,
+     "bornSec": ""
+    }
+   ],
+   "world": {
+    "sections": [
+     {
+      "id": "ws_mxh1ryrvji73zq",
+      "title": "天下大势",
+      "body": "三州分立，北地已失十七年。朝廷只守得住中州一线，南荒名义上归附，实际由马帮说话。",
+      "parent": "",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrvle9hqr",
+      "title": "三州分野",
+      "body": "中州、北地、南荒。北地名义上仍是国土，实际上已经没人管了。",
+      "parent": "ws_mxh1ryrvji73zq",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrvnxg0js",
+      "title": "纪年",
+      "body": "以「承平」为号，现为承平十九年。北地失守那年是承平二年。",
+      "parent": "ws_mxh1ryrvji73zq",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrv2ugalt",
+      "title": "修行体系",
+      "body": "灵息不是内力，是向天地借的。借了要还，还不上就从自己身上扣。",
+      "parent": "",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrv8ct4tu",
+      "title": "境界九品",
+      "body": "一到三品为「引」，四到六品为「承」，七到九品为「御」。九品之上没有路，走上去的人都消失了。",
+      "parent": "ws_mxh1ryrv2ugalt",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrv10uvbv",
+      "title": "代价",
+      "body": "每次动用灵息，寿命按刻扣。三品以下察觉不到，六品之后开始看见自己老。",
+      "parent": "ws_mxh1ryrv2ugalt",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrv2l3vjw",
+      "title": "势力",
+      "body": "真正管事的不超过五家。朝廷算一家，天枢阁算一家，剩下三家在南荒。",
+      "parent": "",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrvkagn8x",
+      "title": "天枢阁",
+      "body": "名义上管天下修行者的名录，实际上是陆家的私产。执事十七人，少主一人。",
+      "parent": "ws_mxh1ryrv2l3vjw",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrvbuk5hy",
+      "title": "南荒马帮",
+      "body": "没有帮主，只有七个头人。谁的路走得通，谁说话就算数。",
+      "parent": "ws_mxh1ryrv2l3vjw",
+      "collapsed": false
+     },
+     {
+      "id": "ws_mxh1ryrvti8zqz",
+      "title": "器物与货币",
+      "body": "银铢是硬通货，一铢约合七日的饭钱。符纸是消耗品，玄铁是战略物资。",
+      "parent": "",
+      "collapsed": false
+     }
+    ]
+   },
+   "refs": [],
+   "matGroups": {
+    "rules": [],
+    "characters": [],
+    "maps": [],
+    "codex": []
+   }
+  },
+  {
+   "id": "b_mxh1ryrwc0z9s2b",
+   "title": "山雨",
+   "type": "long",
+   "target": 300000,
+   "createdAt": 1793420336587,
+   "updatedAt": 1796789936587,
+   "volumes": [
+    {
+     "id": "v_mxh1ryrwj48zj2c",
+     "title": "第一卷 · 渡口",
+     "collapsed": false,
+     "chapters": [
+      {
+       "id": "c_mxh1ryrwpteim2d",
+       "title": "第一章 雾",
+       "content": "天还没亮，渡口的雾把船藏了一半。沈砚之站在岸上，手里那半枚断符贴着掌心，凉得像块冰。\n\n他数了三遍身上剩下的银铢，七枚。够到南荒，不够回头。\n\n老周的车停在坡下，马在嚼草，声音很轻。老周说，走不走，再等一刻雾就散了。\n\n苏晚掀开车帘看了一眼，说这雾里有引灵香的味道。没人点香，那就是有人在等。\n\n阿梧在纸上写了两个字：几个。沈砚之摇头，说不知道。",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 0,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrwiko5k2e",
+       "title": "第二章 七枚银铢",
+       "content": "七枚银铢摊在膝盖上，正面的年号已经磨平了。承平二年到十九年，十七年，钱还是那样的钱。\n\n老周说这种东西南荒不认，那边只认重量。他把其中一枚掂了掂，说这枚轻，是被磨过的。\n\n沈砚之没接话。他磨过这枚，磨掉的是背面的姓。\n\n苏晚在旁边听着，忽然问他，你姓什么。他想了很久，说忘了。",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 0,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrwjevyj2f",
+       "title": "第三章 车马行",
+       "content": "车马行在中州城西，门口那块匾的字缺了一半。老周把车赶进去，伙计接缰绳的时候看了一眼车上的三个人。\n\n这一眼不算失礼，但也不该有。沈砚之把手往袖子里收了收，断符贴着腕骨。\n\n老周去柜上结账，回来的时候脸色不太好。他说，今天往渡口的车，已经发出去四辆了。\n\n平常一天只发两辆。",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 0,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      }
+     ]
+    },
+    {
+     "id": "v_mxh1ryrwgw7sq2g",
+     "title": "第二卷 · 南荒",
+     "collapsed": false,
+     "chapters": [
+      {
+       "id": "c_mxh1ryrwqygm72h",
+       "title": "第四章 引灵香",
+       "content": "引灵香的味道是从雾里来的，很淡，混在水的腥气里。苏晚闻了三次才确认。\n\n她说这种香烧起来能撑三个时辰，三个时辰内谁动用灵息，点香的人就知道。\n\n老周问那怎么办。苏晚说，不怎么办，我们三个都不动，就看他们要等到什么时候。\n\n阿梧在纸上写：那如果是四个呢。",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 0,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      },
+      {
+       "id": "c_mxh1ryrwvchxs2i",
+       "title": "第五章 哑女",
+       "content": "阿梧是沈砚之在雪线南边捡回来的。那时候她蜷在一块石头后面，嘴唇冻得发白，眼睛睁着。\n\n他给了她半块干饼。她没吃，先是在雪上写了两个字：谢谢。\n\n后来一路走下来，她没说过一个字。苏晚说她不是天生哑的，哑药不伤喉咙，但会让人忘了怎么发声。\n\n沈砚之没问她是谁下的药。",
+       "createdAt": 1796876336587,
+       "updatedAt": 1796876336587,
+       "sp": {
+        "state": "todo",
+        "at": 0,
+        "err": "",
+        "tokIn": 0,
+        "tokOut": 0,
+        "sum": ""
+       }
+      }
+     ]
+    }
+   ],
+   "curVol": "v_mxh1ryrwgw7sq2g",
+   "materials": {
+    "rules": [],
+    "characters": [],
+    "maps": [],
+    "codex": []
+   },
+   "relations": [],
+   "relPos": {},
+   "outline": {
+    "main": [],
+    "sub": []
+   },
+   "events": [],
+   "frags": [],
+   "ideas": [],
+   "world": {
+    "sections": []
+   },
+   "refs": [],
+   "matGroups": {
+    "rules": [],
+    "characters": [],
+    "maps": [],
+    "codex": []
+   }
+  }
+ ],
+ "curBook": "b_mxh1ryrwhujs92j",
+ "curCh": "c_mxh1ryrwc76p22l",
+ "settings": {
+  "theme": "night",
+  "size": 18,
+  "line": 1.95,
+  "font": "sans",
+  "sidebar": true,
+  "indent": true,
+  "cats": {
+   "shelf": true,
+   "toc": true,
+   "outline": true,
+   "thought": true,
+   "world": true,
+   "material": true,
+   "idea": true
+  },
+  "groups": {
+   "long": true,
+   "short": true,
+   "split": true,
+   "main": true,
+   "sub": true,
+   "events": true,
+   "frags": true
+  },
+  "view": "write",
+  "matView": "characters",
+  "splitMode": "ai",
+  "splitLimit": 100,
+  "quiet": {}
+ },
+ "savedAt": 1796876336587,
+ "daily": {
+  "date": "2026-12-10",
+  "baseline": 0
+ }
+}
